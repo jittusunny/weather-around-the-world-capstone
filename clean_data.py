@@ -28,8 +28,13 @@ print("\nRows containing missing values:")
 missing_rows = df[df.isnull().any(axis=1)]
 print(missing_rows.to_string(index=False))
 
-# Check for duplicate rows
-print("\nNumber of duplicate rows:")
+# Check and remove duplicate rows
+print("\nNumber of duplicate rows before cleaning:")
+print(df.duplicated().sum())
+
+df = df.drop_duplicates()
+
+print("Number of duplicate rows after cleaning:")
 print(df.duplicated().sum())
 
 # Remove rows with missing weather information
