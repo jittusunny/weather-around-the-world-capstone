@@ -1,0 +1,144 @@
+City,Country,Condition,Temperature,Wind,Local_Time
+Accra,Ghana,Passing clouds. Warm,84 °F,8 mph,Sat 11:22 pm
+Addis Ababa,Ethiopia,Passing clouds. Mild,63 °F,12 mph,Sun 2:22 am
+Adelaide,Australia,Cool,63 °F,4 mph,Sun 9:52 am
+Algiers,Algeria,Clear. Cool,61 °F,0 mph,Sun 12:22 am
+Almaty,Kazakhstan,Overcast. Chilly,37 °F,0 mph,Sun 4:22 am
+Amman,Jordan,Clear. Mild,64 °F,3 mph,Sun 2:22 am
+Amsterdam,Netherlands,Passing clouds. Chilly,36 °F,20 mph,Sun 12:22 am
+Anadyr,Russia,Overcast. Cold,11 °F,11 mph,Sun 11:22 am
+Anchorage,USA,Sunny. Chilly,27 °F,3 mph,Sat 2:22 pm
+Ankara,Turkey,Clear. Chilly,36 °F,0 mph,Sun 2:22 am
+Antananarivo,Madagascar,Passing clouds. Mild,63 °F,5 mph,Sun 2:22 am
+Asuncion,Paraguay,Passing clouds. Warm,77 °F,2 mph,Sat 8:22 pm
+Athens,Greece,Mild,65 °F,13 mph,Sun 1:22 am
+Atlanta,USA,Clear. Cool,55 °F,3 mph,Sat 6:22 pm
+Auckland,New Zealand,Broken clouds. Mild,72 °F,13 mph,Sun 12:22 pm
+Baghdad,Iraq,,,,Sun 2:22 am
+Bangkok,Thailand,Passing clouds. Warm,79 °F,7 mph,Sun 6:22 am
+Barcelona,Spain,Partly cloudy. Cool,54 °F,6 mph,Sun 12:22 am
+Beijing,China,Clear. Cold,25 °F,1 mph,Sun 7:22 am
+Beirut,Lebanon,Overcast. Cool,61 °F,0 mph,Sun 1:22 am
+Belgrade,Serbia,Passing clouds. Chilly,37 °F,13 mph,Sun 12:22 am
+Bengaluru,India,Fog. Mild,68 °F,7 mph,Sun 4:52 am
+Berlin,Germany,Clear. Cold,25 °F,13 mph,Sun 12:22 am
+Bogota,Colombia,Thundershowers. Partly cloudy,63 °F,9 mph,Sat 6:22 pm
+Boston,USA,Passing clouds. Cool,49 °F,12 mph,Sat 6:22 pm
+Brasilia,Brazil,Passing clouds. Mild,75 °F,5 mph,Sat 8:22 pm
+Brisbane,Australia,Cool,70 °F,3 mph,Sun 9:22 am
+Brussels,Belgium,Clear. Chilly,36 °F,9 mph,Sun 12:22 am
+Bucharest,Romania,Passing clouds. Chilly,27 °F,24 mph,Sun 1:22 am
+Budapest,Hungary,Overcast. Chilly,36 °F,7 mph,Sun 12:22 am
+Buenos Aires,Argentina,Clear. Warm,82 °F,7 mph,Sat 8:22 pm
+Cairo,Egypt,Haze. Mild,63 °F,5 mph,Sun 1:22 am
+Calgary,Canada,Partly sunny. Chilly,37 °F,5 mph,Sat 5:22 pm
+Canberra,Australia,Passing clouds. Mild,68 °F,16 mph,Sun 10:22 am
+Cape Town,South Africa,Passing clouds. Mild,64 °F,6 mph,Sun 1:22 am
+Caracas,Venezuela,Passing clouds. Warm,82 °F,3 mph,Sat 7:22 pm
+Casablanca,Morocco,Cool,59 °F,3 mph,Sat 11:22 pm
+Chicago,USA,Passing clouds. Cool,48 °F,7 mph,Sat 5:22 pm
+Copenhagen,Denmark,Passing clouds. Chilly,34 °F,24 mph,Sun 12:22 am
+Dallas,USA,Partly sunny. Mild,71 °F,10 mph,Sat 5:22 pm
+Dar es Salaam,Tanzania,Passing clouds. Warm,81 °F,6 mph,Sun 2:22 am
+Darwin,Australia,Sunny. Warm,82 °F,6 mph,Sun 8:52 am
+Denver,USA,Cloudy. Chilly,33 °F,24 mph,Sat 4:22 pm
+Detroit,USA,Clear. Quite cool,42 °F,9 mph,Sat 6:22 pm
+Dhaka,Bangladesh,Haze. Mild,72 °F,6 mph,Sun 5:22 am
+Doha,Qatar,Clear. Mild,75 °F,6 mph,Sun 2:22 am
+Dubai,United Arab Emirates,Clear. Warm,77 °F,5 mph,Sun 3:22 am
+Dublin,Ireland,Passing clouds. Quite cool,41 °F,7 mph,Sat 11:22 pm
+Edmonton,Canada,Broken clouds. Chilly,32 °F,2 mph,Sat 5:22 pm
+Frankfurt,Germany,Clear. Chilly,30 °F,9 mph,Sun 12:22 am
+Guatemala City,Guatemala,Scattered clouds. Mild,70 °F,12 mph,Sat 5:22 pm
+Halifax,Canada,Passing clouds. Quite cool,45 °F,16 mph,Sat 7:22 pm
+Hanoi,Vietnam,Clear. Cool,61 °F,5 mph,Sun 6:22 am
+Harare,Zimbabwe,Overcast. Mild,63 °F,7 mph,Sun 1:22 am
+Havana,Cuba,Passing clouds. Mild,73 °F,9 mph,Sat 7:22 pm
+Helsinki,Finland,Passing clouds. Chilly,32 °F,9 mph,Sun 1:22 am
+Hong Kong,Hong Kong,Passing clouds. Mild,64 °F,8 mph,Sun 7:22 am
+Honolulu,USA,Scattered clouds. Warm,79 °F,14 mph,Sat 1:22 pm
+Houston,USA,Broken clouds. Mild,73 °F,15 mph,Sat 5:22 pm
+Indianapolis,USA,Partly sunny. Cool,55 °F,20 mph,Sat 6:22 pm
+Islamabad,Pakistan,Clear. Cool,57 °F,0 mph,Sun 4:22 am
+Istanbul,Turkey,Partly cloudy. Cool,55 °F,18 mph,Sun 2:22 am
+Jakarta,Indonesia,Passing clouds. Warm,77 °F,7 mph,Sun 6:22 am
+Jerusalem,Israel,Cool,64 °F,3 mph,Sun 1:22 am
+Johannesburg,South Africa,Passing clouds. Mild,70 °F,13 mph,Sun 1:22 am
+Kabul,Afghanistan,Clear. Refreshingly cool,59 °F,0 mph,Sun 3:52 am
+Karachi,Pakistan,Haze. Mild,70 °F,9 mph,Sun 4:22 am
+Kathmandu,Nepal,Passing clouds. Cool,48 °F,2 mph,Sun 5:07 am
+Khartoum,Sudan,Clear. Mild,75 °F,5 mph,Sun 1:22 am
+Kingston,Jamaica,Hot,90 °F,7 mph,Sat 6:22 pm
+Kinshasa,Congo Dem. Rep.,Passing clouds. Warm,79 °F,5 mph,Sun 12:22 am
+Kiritimati,Kiribati,Broken clouds. Warm,86 °F,7 mph,Sun 1:22 pm
+Kolkata,India,Passing clouds. Mild,68 °F,7 mph,Sun 4:52 am
+Kuala Lumpur,Malaysia,Passing clouds. Warm,77 °F,0 mph,Sun 7:22 am
+Kuwait City,Kuwait,Haze. Refreshingly cool,62 °F,9 mph,Sun 2:22 am
+Kyiv,Ukraine,Overcast. Chilly,30 °F,4 mph,Sun 1:22 am
+La Paz,Bolivia,Overcast. Cool,52 °F,34 mph,Sat 7:22 pm
+Lagos,Nigeria,Passing clouds. Warm,84 °F,6 mph,Sun 12:22 am
+Lahore,Pakistan,Fog. Cool,55 °F,0 mph,Sun 4:22 am
+Las Vegas,USA,Partly sunny. Mild,63 °F,9 mph,Sat 3:22 pm
+Lima,Peru,Overcast. Warm,84 °F,22 mph,Sat 6:22 pm
+Lisbon,Portugal,Passing clouds. Cool,54 °F,0 mph,Sat 11:22 pm
+London,United Kingdom,Mostly cloudy. Cool,52 °F,5 mph,Sat 11:22 pm
+Los Angeles,USA,Sunny. Mild,75 °F,3 mph,Sat 3:22 pm
+Madrid,Spain,Low clouds. Quite cool,45 °F,2 mph,Sun 12:22 am
+Managua,Nicaragua,Passing clouds. Warm,88 °F,9 mph,Sat 5:22 pm
+Manila,Philippines,Passing clouds. Mild,76 °F,0 mph,Sun 7:22 am
+Melbourne,Australia,Sprinkles. Mostly cloudy,57 °F,18 mph,Sun 10:22 am
+Mexico City,Mexico,Light rain. More clouds than sun,54 °F,8 mph,Sat 5:22 pm
+Miami,USA,Overcast. Mild,69 °F,6 mph,Sat 6:22 pm
+Minneapolis,USA,Scattered clouds. Cool,54 °F,22 mph,Sat 5:22 pm
+Minsk,Belarus,Passing clouds. Cold,25 °F,3 mph,Sun 2:22 am
+Montevideo,Uruguay,Sunny. Pleasantly warm,82 °F,7 mph,Sat 8:22 pm
+Montréal,Canada,Drizzle. Overcast,41 °F,6 mph,Sat 6:22 pm
+Moscow,Russia,Overcast. Chilly,27 °F,2 mph,Sun 2:22 am
+Mumbai,India,Clear. Warm,83 °F,4 mph,Sun 4:52 am
+Nairobi,Kenya,Passing clouds. Mild,64 °F,6 mph,Sun 2:22 am
+Nassau,Bahamas,Passing clouds. Mild,75 °F,7 mph,Sat 6:22 pm
+New Delhi,India,Fog. Cool,54 °F,0 mph,Sun 4:52 am
+New Orleans,USA,Sunny. Refreshingly cool,59 °F,6 mph,Sat 5:22 pm
+New York,USA,Clear. Cool,49 °F,14 mph,Sat 6:22 pm
+Oslo,Norway,Overcast. Chilly,30 °F,6 mph,Sun 12:22 am
+Ottawa,Canada,Light rain. Mostly cloudy,37 °F,9 mph,Sat 6:22 pm
+Paris,France,Clear. Chilly,36 °F,8 mph,Sun 12:22 am
+Perth,Australia,Sunny. Mild,70 °F,26 mph,Sun 7:22 am
+Philadelphia,USA,Passing clouds. Cool,51 °F,13 mph,Sat 6:22 pm
+Phoenix,USA,Broken clouds. Mild,74 °F,7 mph,Sat 4:22 pm
+Prague,Czechia,Overcast. Cold,25 °F,9 mph,Sun 12:22 am
+Reykjavik,Iceland,Light rain. Fog,39 °F,17 mph,Sat 11:22 pm
+Rio de Janeiro,Brazil,Drizzle. Mostly cloudy,73 °F,14 mph,Sat 8:22 pm
+Riyadh,Saudi Arabia,Clear. Refreshingly cool,61 °F,2 mph,Sun 2:22 am
+Rome,Italy,Clear. Quite cool,43 °F,8 mph,Sun 12:22 am
+Salt Lake City,USA,Passing clouds. Cool,47 °F,14 mph,Sat 4:22 pm
+San Francisco,USA,Broken clouds. Mild,63 °F,0 mph,Sat 3:22 pm
+San Juan,Puerto Rico,Passing clouds. Warm,82 °F,6 mph,Sat 7:22 pm
+San Salvador,El Salvador,Passing clouds. Warm,86 °F,7 mph,Sat 5:22 pm
+Santiago,Chile,Sunny. Mild,75 °F,13 mph,Sat 8:22 pm
+Santo Domingo,Dominican Republic,Partly sunny. Warm,86 °F,4 mph,Sat 7:22 pm
+São Paulo,Brazil,Passing clouds. Mild,66 °F,7 mph,Sat 8:22 pm
+Seattle,USA,Passing clouds. Cool,48 °F,5 mph,Sat 3:22 pm
+Seoul,South Korea,Passing clouds. Chilly,30 °F,5 mph,Sun 8:22 am
+Shanghai,China,Sunny. Quite cool,41 °F,1 mph,Sun 7:22 am
+Singapore,Singapore,Partly sunny. Warm,77 °F,2 mph,Sun 7:22 am
+Sofia,Bulgaria,Light snow. Overcast,30 °F,4 mph,Sun 1:22 am
+St. John's,Canada,Drizzle. Low clouds,45 °F,21 mph,Sat 7:52 pm
+Stockholm,Sweden,Passing clouds. Chilly,27 °F,3 mph,Sun 12:22 am
+Suva,Fiji,Overcast. Warm,82 °F,22 mph,Sun 11:22 am
+Sydney,Australia,Scattered clouds. Warm,77 °F,10 mph,Sun 10:22 am
+Taipei,Taiwan,Passing clouds. Mild,64 °F,15 mph,Sun 7:22 am
+Tallinn,Estonia,Partly cloudy. Chilly,32 °F,12 mph,Sun 1:22 am
+Tashkent,Uzbekistan,Overcast. Quite cool,44 °F,2 mph,Sun 4:22 am
+Tegucigalpa,Honduras,Partly sunny. Mild,73 °F,17 mph,Sat 5:22 pm
+Tehran,Iran,,,,Sun 2:52 am
+Tokyo,Japan,Passing clouds. Cool,50 °F,18 mph,Sun 8:22 am
+Toronto,Canada,Passing clouds. Quite cool,41 °F,13 mph,Sat 6:22 pm
+Vancouver,Canada,Partly sunny. Cool,48 °F,8 mph,Sat 4:22 pm
+Vienna,Austria,Overcast. Chilly,28 °F,7 mph,Sun 12:22 am
+Warsaw,Poland,Passing clouds. Cold,23 °F,8 mph,Sun 12:22 am
+Washington DC,USA,Passing clouds. Refreshingly cool,56 °F,3 mph,Sat 6:22 pm
+Winnipeg,Canada,Chilly,30 °F,5 mph,Sat 6:22 pm
+Yangon,Myanmar,Clear. Mild,72 °F,2 mph,Sun 5:52 am
+Zagreb,Croatia,Overcast. Chilly,34 °F,8 mph,Sun 12:22 am
+Zürich,Switzerland,Clear. Cold,25 °F,1 mph,Sun 12:22 am
