@@ -1,10 +1,12 @@
 # Weather Around the World Capstone
 
-A web scraping and data analysis project using Python, Selenium, Pandas, and SQLite.
+A web scraping, data analysis, and interactive dashboard project using Python, Selenium, Pandas, SQLite, Streamlit, and Plotly.
 
 ## Project Overview
 
 This project collects weather information from cities around the world using Selenium. The scraped data is cleaned and transformed using Pandas, analyzed, and stored in a SQLite database.
+
+An interactive dashboard built with Streamlit and Plotly allows users to explore weather information through charts and filters.
 
 ## Data Cleaning and Transformation
 
@@ -66,6 +68,37 @@ python analyze_data.py
 - `clean_data.py`: Cleans the raw data and saves `weather_data_cleaned.csv`.
 - `database.py`: Imports raw and cleaned CSV data into separate SQLite tables.
 - `analyze_data.py`: Analyzes the cleaned weather data and displays visualizations.
+- `app.py`: Runs the interactive Streamlit weather dashboard.
+
+## Interactive Weather Dashboard
+
+The project includes an interactive dashboard built using Streamlit and Plotly.
+
+The dashboard reads weather data from the `cleaned_weather` table in the SQLite database (`weather.db`).
+
+### Dashboard Features
+
+- Summary metrics showing total cities, average temperature, and average wind speed.
+- Country dropdown filter.
+- Temperature range slider.
+- Average temperature by country bar chart.
+- Temperature distribution histogram.
+- Temperature vs. wind speed scatter plot.
+- Interactive weather data table.
+
+The charts and data table update based on the selected filters.
+
+### Run the Dashboard
+
+After the database has been created, run:
+
+```bash
+streamlit run app.py
+```
+
+Open the local URL displayed in the terminal, usually:
+
+`http://localhost:8501`
 
 ## Project Files
 
@@ -74,6 +107,7 @@ python analyze_data.py
 - `clean_data.py`
 - `database.py`
 - `analyze_data.py`
+- `app.py`
 - `weather_data_raw.csv`
 - `weather_data_cleaned.csv`
 - `weather.db`
