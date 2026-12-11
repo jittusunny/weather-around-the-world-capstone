@@ -116,3 +116,8 @@ Open the local URL displayed in the terminal, usually:
 ## Pagination
 
 The weather website displays the available city weather information in a single table on the page. The scraper collects all available rows from this table. Pagination was not required for this particular webpage.
+## Dashboard Screenshot
+
+The screenshot below shows the interactive Streamlit dashboard, including summary metrics, filters, and visualizations.
+
+![Weather Around the World Streamlit Dashboard](screenshots/dashboard.png)
